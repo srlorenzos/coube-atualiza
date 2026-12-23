@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/srlorenzos/coube-atualiza/releases/latest/download/Coube-Atualiza-Setup.exe"><b>⬇ Baixar grátis</b></a> ·
   <a href="https://github.com/srlorenzos/coube-atualiza/releases/latest/download/Coube-Atualiza-Portatil.exe">Versão portátil</a> ·
-  <a href="https://coube-solutions.vercel.app/#precos">Planos</a> ·
+  <a href="https://solutions.coube.shop/#precos">Planos</a> ·
   <a href="https://github.com/srlorenzos/coube-atualiza/issues/new/choose">Suporte</a>
 </p>
 
@@ -32,7 +32,7 @@
 
 ## Planos
 
-O Coube Atualiza é grátis para o dia a dia. Um **Coube Pro** (R$ 39,90/ano ou R$ 89,90 vitalício) libera os recursos `PRO` deste app e de todos os outros apps da Coube Solutions: Desinstalador, Turbo, Atualiza, Escudo e Drivers. Compre em **[coube-solutions.vercel.app](https://coube-solutions.vercel.app/#precos)**.
+O Coube Atualiza é grátis para o dia a dia. Um **Coube Pro** (R$ 39,90/ano ou R$ 89,90 vitalício) libera os recursos `PRO` deste app e de todos os outros apps da Coube Solutions: Desinstalador, Turbo, Atualiza, Escudo e Drivers. Compre em **[coube-solutions.vercel.app](https://solutions.coube.shop/#precos)**.
 
 ## Requisitos
 
